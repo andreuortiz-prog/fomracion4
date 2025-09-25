@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Formación AI",
+  "description": "Una aplicación web para consultores que genera automáticamente presentaciones y materiales de formación a partir de contenido en bruto y un diálogo guiado, utilizando la IA de Gemini.",
+  "requestFramePermissions": []
+}
